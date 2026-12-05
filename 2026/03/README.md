@@ -1,0 +1,3 @@
+# Day 3: Foggy Forest
+
+https://adventofcode.com/2026/day/3
